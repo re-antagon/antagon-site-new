@@ -354,40 +354,9 @@ export default defineConfig({
         "query-input": "required name=search_term_string"
       }
     }`],
-    [
-      'script',
-      { async: '', src: 'https://www.googletagmanager.com/gtag/js?id=G-P7LSNPZV1S' }
-    ],
-    [
-      'script',
-      {},
-      `window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-P7LSNPZV1S');`
-    ],
-    [
-      'script',
-      {
-        type: 'text/javascript',
-        async: true,
-      },
-      `
-      (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=103960154', 'ym');
-      
-      ym(103960154, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
-      `
-    ],
-    [
-      'noscript',
-      {},
-      '<div><img src="https://mc.yandex.ru/watch/103960154" style="position:absolute; left:-9999px;" alt="" /></div>'
-    ],
+    // Аналитика (Яндекс.Метрика) загружается только после явного согласия
+    // посетителя — см. .vitepress/theme/consent.ts и ConsentBanner.vue.
+    // Google Analytics на сайте не используется.
   ],
   cleanUrls: true,
   ignoreDeadLinks: true,
@@ -414,7 +383,7 @@ export default defineConfig({
     ],
     
     footer: {
-      message: 'Antagon вики распространяется в формате "как есть" и не обязана содержать актуальную информацию.',
+      message: 'Antagon вики распространяется в формате "как есть" и не обязана содержать актуальную информацию. <a href="/privacy">Политика обработки персональных данных</a>',
       copyright: 'Copyright © 2021-2026 Re:Antagon'
     },
 
