@@ -354,9 +354,6 @@ export default defineConfig({
         "query-input": "required name=search_term_string"
       }
     }`],
-    // Аналитика (Яндекс.Метрика) загружается только после явного согласия
-    // посетителя — см. .vitepress/theme/consent.ts и ConsentBanner.vue.
-    // Google Analytics на сайте не используется.
   ],
   cleanUrls: true,
   ignoreDeadLinks: true,
@@ -383,7 +380,7 @@ export default defineConfig({
     ],
     
     footer: {
-      message: 'Antagon вики распространяется в формате "как есть" и не обязана содержать актуальную информацию. <a href="/privacy">Политика обработки персональных данных</a>',
+      message: 'Antagon вики распространяется в формате "как есть" и не обязана содержать актуальную информацию. <a href="/privacy">Конфиденциальность</a>',
       copyright: 'Copyright © 2021-2026 Re:Antagon'
     },
 
