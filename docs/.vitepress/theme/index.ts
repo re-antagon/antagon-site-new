@@ -11,15 +11,21 @@ import ItemFrontmatter from './ItemFrontmatter.vue'
 import MechanicCard from './MechanicCard.vue'
 import VideoPlayer from './VideoPlayer.vue'
 import InventorySlot from './minecraft_inventory/InventorySlot.vue'
+import Layout from './Layout.vue'
+import ConsentResetButton from './ConsentResetButton.vue'
+import { initAnalyticsFromConsent } from './consent'
 import './style.css'
 
 export default {
   extends: DefaultTheme,
+  Layout,
   enhanceApp({ app, router }) {
     if (typeof window !== 'undefined') {
       document.addEventListener('selectionchange', applySelectionColorsStyle)
       initMineTip()
       initSidebarAutoExpand(router)
+      // Яндекс.Метрика грузится только если согласие уже было дано ранее.
+      initAnalyticsFromConsent()
     }
     app.component('CraftingRecipe', CraftingRecipe)
     app.component('FurnaceRecipe', FurnaceRecipe)
@@ -32,6 +38,7 @@ export default {
     app.component('ItemFrontmatter', ItemFrontmatter)
     app.component('MechanicCard', MechanicCard)
     app.component('VideoPlayer', VideoPlayer)
+    app.component('ConsentResetButton', ConsentResetButton)
   }
 } satisfies Theme
 
