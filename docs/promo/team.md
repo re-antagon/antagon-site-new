@@ -15,7 +15,7 @@ import { onMounted } from 'vue'
 // ==========================================
 const coreMembers = [
   {
-    avatar: 'https://cdn.discordapp.com/avatars/590069040215490579/782808560f96b637734bebe373f9389a.webp?size=1024',
+    avatar: 'https://cdn.discordapp.com/avatars/590069040215490579/8f80ebc030c0b1dcd39e6d9dc89bff3e.webp?size=1024',
     name: 'DmitriySM',
     title: 'Создатель сервера',
     links: [
@@ -80,7 +80,7 @@ const builders = [
 
 const artifactor = [
   {
-    avatar: 'https://cdn.discordapp.com/avatars/590069040215490579/782808560f96b637734bebe373f9389a.webp?size=1024',
+    avatar: 'https://cdn.discordapp.com/avatars/590069040215490579/8f80ebc030c0b1dcd39e6d9dc89bff3e.webp?size=1024',
     name: 'DmitriySM',
     title: 'Главный артефактор',
     links: [
