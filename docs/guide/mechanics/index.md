@@ -49,7 +49,7 @@ description: "Обзор механик и фишек сервера Re:Antagon.
   <MechanicCard
     title="Искажение (Distorta)"
     href="/gods/7_distorta"
-    description="[Заклинания](/guide/mechanics/distortion-spells), [Некромантия](/guide/mechanics/necromancy), [Нежить](/guide/mechanics/turn_undead) и [Проклятые мечи](/guide/mechanics/cursed_golden_swords)"
+    description="[Заклинания](/guide/mechanics/distortion-spells), [Некромантия](/guide/mechanics/necromancy), [Нежить](/guide/mechanics/turn_undead), [Проклятые мечи](/guide/mechanics/cursed_golden_swords) и [Паутина](/guide/mechanics/web)"
   />
 </div>
 
@@ -80,11 +80,6 @@ description: "Обзор механик и фишек сервера Re:Antagon.
     href="/guide/mechanics/fire_adjustment"
     description="Выпадение угля из сгоревшей древесины и защита от лесных пожаров"
     img="/assets/mechanics/fire_drops_coal.jpg"
-  />
-  <MechanicCard
-    title="Паутина"
-    href="/guide/mechanics/web"
-    description="Измененное поведение и вязкость паутины"
   />
 </div>
 
