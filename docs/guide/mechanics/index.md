@@ -98,11 +98,6 @@ description: "Обзор механик и фишек сервера Re:Antagon.
     href="/gods/purgatory"
     description="Четвертое измерение, Буря Праха, укрытия и босс Око Шторма"
   />
-  <MechanicCard
-    title="Места и локации"
-    href="/guide/places/"
-    description="Особые точки и постройки на карте сервера"
-  />
 </div>
 
 
