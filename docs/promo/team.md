@@ -42,7 +42,7 @@ const moderators = [
     ]
   },
   {
-    avatar: 'https://cdn.discordapp.com/avatars/1525487098487115959/feb6cb17126c6713770d4acbe64a6686.webp?size=1024',
+    avatar: 'https://cdn.discordapp.com/avatars/1525487098487115959/cf587eff201a7c5d4176407c3871895c.webp?size=1024',
     name: 'samikoppersi',
     title: 'Моделлер, Модератор',
     links: [
