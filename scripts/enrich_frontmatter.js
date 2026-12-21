@@ -81,7 +81,7 @@ function getMdFiles(dir) {
     const stat = fs.statSync(fullPath);
     if (stat && stat.isDirectory()) {
       results = results.concat(getMdFiles(fullPath));
-    } else if (file.endsWith('.md') && !file.endsWith('index.md') && !file.endsWith('unique_items.md')) {
+    } else if (file.endsWith('.md') && !file.endsWith('index.md')) {
       results.push(fullPath);
     }
   });

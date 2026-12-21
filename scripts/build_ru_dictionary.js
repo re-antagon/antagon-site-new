@@ -590,7 +590,7 @@ function scanCustomItems(dir) {
     const stat = fs.statSync(fullPath);
     if (stat && stat.isDirectory()) {
       scanCustomItems(fullPath);
-    } else if (file.endsWith('.md') && !file.endsWith('index.md') && !file.endsWith('unique_items.md')) {
+    } else if (file.endsWith('.md') && !file.endsWith('index.md')) {
       const content = fs.readFileSync(fullPath, 'utf-8');
       const filenameTitle = path.basename(file, '.md').trim();
       const relativeRoute = '/' + path.relative(path.join(__dirname, '../docs'), fullPath)

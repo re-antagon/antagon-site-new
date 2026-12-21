@@ -195,8 +195,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           link: '/gods/mobs/',
           collapsed: catalog !== 'mobs',
           items: getFolderSidebar('/gods/mobs')
-        },
-        { text: 'Уникальные артефакты', link: '/gods/items/unique_items' }
+        }
       ]
     },
     {
@@ -480,7 +479,6 @@ export default defineConfig({
       '/gods/prana': getWikiSidebar({ mechanicsSection: 'gods' }),
       '/gods/purgatory': getWikiSidebar({ mechanicsSection: 'transport' }),
       '/gods/atheism': getWikiSidebar({ mechanicsSection: 'gods' }),
-      '/gods/items/unique_items': getWikiSidebar(),
       '/gods/items/general/': getWikiSidebar({ catalog: 'general' }),
       '/gods/mobs/': getWikiSidebar({ catalog: 'mobs' }),
       '/gods/items/': getWikiSidebar(),
