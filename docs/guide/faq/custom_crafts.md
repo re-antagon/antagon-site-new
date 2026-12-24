@@ -30,3 +30,39 @@ description: "Кастомные рецепты крафта ванильных 
   output_count="2" 
   shapeless="true"
 />
+
+## Раздатчик
+
+Раздатчик можно скрафтить из лука и выбрасывателя.
+
+<CraftingRecipe 
+  input1="bow" 
+  input2="dropper"
+  output="dispenser" 
+  shapeless="true"
+/>
+
+## Нитки
+
+Нитки можно скрафтить из шерсти.
+
+<CraftingRecipe 
+  input1="white_wool;orange_wool;magenta_wool;light_blue_wool;yellow_wool;lime_wool;pink_wool;gray_wool;light_gray_wool;cyan_wool;purple_wool;blue_wool;brown_wool;green_wool;red_wool;black_wool" 
+  output="string" 
+  output_count="3"
+  shapeless="true"
+/>
+
+## Бутылочка с медом
+
+Бутылочки с медом можно скрафтить из пчелиных сот и пузырька
+
+<CraftingRecipe 
+  input1="glass_bottle" 
+  input2="honeycomb"
+  input3="honeycomb"
+  input4="honeycomb"
+  input5="honeycomb"
+  output="honey_bottle" 
+  shapeless="true"
+/>
