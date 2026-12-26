@@ -7,6 +7,7 @@ const files = fs.readdirSync(itemsDir).filter(f => f.endsWith('.png')).map(f => 
 const dict = {
   // Common blocks & items
   air: 'Воздух',
+  amethyst_shard: 'Осколок аметиста',
   apple: 'Яблоко',
   arrow: 'Стрела',
   baked_potato: 'Печёный картофель',

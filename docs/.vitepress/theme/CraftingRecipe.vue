@@ -28,7 +28,7 @@
         <span 
           v-if="shapeless" 
           class="mcui-shapeless" 
-          title="This recipe is shapeless; the inputs may be placed in any arrangement in the crafting grid."
+          title="Бесформенный рецепт. Ингредиенты можно разместить в любом порядке."
         >
           <br>
         </span>
