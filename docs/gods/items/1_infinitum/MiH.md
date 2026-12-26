@@ -44,7 +44,7 @@ description: "MiH - предмет Бога Постижения, позволя
   input1="clock_crystal"
   input2="mechanic_heart"
   output="MiH"
-  shapeless="true"
+  shapeless
 />
 
 

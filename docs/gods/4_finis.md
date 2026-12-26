@@ -100,7 +100,7 @@ description: "Бог Окончания (Finis - Ultimum Tectumque) на сер�
   input1="coal"
   input2="coal"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 

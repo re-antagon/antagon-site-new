@@ -38,7 +38,7 @@ description: "Послесловие для атеистов на сервере
   input3="lightning_rod"
   input4="lightning_rod"
   output="lodestone"
-  shapeless="true"
+  shapeless
 />
 
 - **Усиленный**: 2 базовых блокиратора + 3 ![Громоотвод](/assets/items/lightning_rod.png) громоотвода + 3 ![Изумруд](/assets/items/emerald.png) изумруда
@@ -52,7 +52,7 @@ description: "Послесловие для атеистов на сервере
   input7="emerald"
   input8="emerald"
   output="lodestone"
-  shapeless="true"
+  shapeless
 />
 
 - **Продвинутый**: 2 усиленных блокиратора + 3 ![Громоотвод](/assets/items/lightning_rod.png) громоотвода + 2 ![Алмаз](/assets/items/diamond.png) алмаза
@@ -65,7 +65,7 @@ description: "Послесловие для атеистов на сервере
   input6="diamond"
   input7="diamond"
   output="lodestone"
-  shapeless="true"
+  shapeless
 />
 
 - **Максимальный**: 2 продвинутых блокиратора + 3 ![Громоотвод](/assets/items/lightning_rod.png) громоотвода + 1 ![Незеритовый слиток](/assets/items/netherite_ingot.png) незеритовый слиток
@@ -77,7 +77,7 @@ description: "Послесловие для атеистов на сервере
   input5="lightning_rod"
   input6="netherite_ingot"
   output="lodestone"
-  shapeless="true"
+  shapeless
 />
 
 ::: tip Примечание

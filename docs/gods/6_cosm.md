@@ -113,7 +113,7 @@ description: "Бог Космоса (Cosm - Cielo infinito) на сервере 
   input1="ender_pearl"
   input2="ender_pearl"
   output="ender_pearl:enchanted"
-  shapeless="true"
+  shapeless
 />
 
 #### Ключ измерений
@@ -142,7 +142,7 @@ description: "Бог Космоса (Cosm - Cielo infinito) на сервере 
   input8="ender_pearl:enchanted"
   input9="ender_pearl:enchanted"
   output="lapis_lazuli:enchanted"
-  shapeless="true"
+  shapeless
 />
 
 ::: tip Совет

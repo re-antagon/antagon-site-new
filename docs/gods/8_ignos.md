@@ -156,7 +156,7 @@ description: "Бог Хаоса (Ignos - Chaos) на сервере Re:Antagon. 
   input5="apple"
   input6="diamond"
   output="popped_chorus_fruit"
-  shapeless="true"
+  shapeless
 />
 
 ::: tip Примечание

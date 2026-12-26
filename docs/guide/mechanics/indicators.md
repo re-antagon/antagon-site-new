@@ -38,7 +38,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input1="water_bottle"
   input2="glow_ink_sac"
   output="basis_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -54,7 +54,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input1="basis_big"
   input2="gunpowder"
   output="basis_splash_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -70,7 +70,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input1="basis_big"
   input2="echo_shard"
   output="blue_indicator_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -87,7 +87,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input2="echo_shard"
   input3="gunpowder"
   output="blue_indicator_splash_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -103,7 +103,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input1="basis_big"
   input2="grass_block"
   output="green_indicator_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -120,7 +120,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input2="grass_block"
   input3="gunpowder"
   output="green_indicator_splash_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -136,7 +136,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input1="basis_big"
   input2="pink_petals"
   output="pink_indicator_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -153,7 +153,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input2="pink_petals"
   input3="gunpowder"
   output="pink_indicator_splash_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -169,7 +169,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input1="basis_big"
   input2="redstone"
   output="red_indicator_big"
-  shapeless="true"
+  shapeless
 />
 
 
@@ -186,7 +186,7 @@ description: "Зелья-индикаторы на сервере Re:Antagon. У
   input2="redstone"
   input3="gunpowder"
   output="red_indicator_splash_big"
-  shapeless="true"
+  shapeless
 />
 
 

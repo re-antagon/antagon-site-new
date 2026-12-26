@@ -87,7 +87,7 @@ description: "Информация о пране - ключевой механи
   input2="iron_nugget"
   input3="glass_bottle"
   output="nether_wart"
-  shapeless="true"
+  shapeless
 />
 
 ::: warning Ограничения

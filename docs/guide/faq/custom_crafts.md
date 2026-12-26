@@ -14,7 +14,7 @@ description: "Кастомные рецепты крафта ванильных 
   input1="coal;charcoal" 
   output="black_dye" 
   output_count="1" 
-  shapeless="true"
+  shapeless
 />
 
 ## Мицелий
@@ -28,7 +28,7 @@ description: "Кастомные рецепты крафта ванильных 
   input4="brown_mushroom" 
   output="mycelium" 
   output_count="2" 
-  shapeless="true"
+  shapeless
 />
 
 ## Раздатчик
@@ -39,7 +39,7 @@ description: "Кастомные рецепты крафта ванильных 
   input1="bow" 
   input2="dropper"
   output="dispenser" 
-  shapeless="true"
+  shapeless
 />
 
 ## Нитки
@@ -50,7 +50,7 @@ description: "Кастомные рецепты крафта ванильных 
   input1="white_wool;orange_wool;magenta_wool;light_blue_wool;yellow_wool;lime_wool;pink_wool;gray_wool;light_gray_wool;cyan_wool;purple_wool;blue_wool;brown_wool;green_wool;red_wool;black_wool" 
   output="string" 
   output_count="3"
-  shapeless="true"
+  shapeless
 />
 
 ## Бутылочка с медом
@@ -64,5 +64,5 @@ description: "Кастомные рецепты крафта ванильных 
   input4="honeycomb"
   input5="honeycomb"
   output="honey_bottle" 
-  shapeless="true"
+  shapeless
 />

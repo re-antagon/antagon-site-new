@@ -126,7 +126,7 @@ keywords: "antagon как работают боги, боги антагон, с
   input8="emerald"
   input9="golden_apple"
   output="echo_shard"
-  shapeless="true"
+  shapeless
 />
 
 ### Ослабление эффектов

@@ -14,7 +14,7 @@
   input9="oak_planks" 
   output="oak_chest_boat" 
   output_count="1" 
-  shapeless="true"
+  shapeless
 />
 
 ## Плавка в печи

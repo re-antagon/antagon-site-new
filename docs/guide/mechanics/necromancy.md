@@ -54,7 +54,7 @@ description: "Некромантия Бога Искажения на серве
   input1="cobblestone"
   input2="rotten_flesh"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -65,7 +65,7 @@ description: "Некромантия Бога Искажения на серве
   input1="cobblestone"
   input2="bone"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -77,7 +77,7 @@ description: "Некромантия Бога Искажения на серве
   input2="bone"
   input3="fire_charge"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -88,7 +88,7 @@ description: "Некромантия Бога Искажения на серве
   input1="cobblestone"
   input2="breeze_rod"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -100,7 +100,7 @@ description: "Некромантия Бога Искажения на серве
   input2="rotten_flesh"
   input3="sugar"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -118,7 +118,7 @@ description: "Некромантия Бога Искажения на серве
   input8="cobblestone"
   input9="phantom_membrane"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ::: tip Примечание
@@ -134,7 +134,7 @@ description: "Некромантия Бога Искажения на серве
   input2="bone"
   input3="tripwire_hook"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -147,7 +147,7 @@ description: "Некромантия Бога Искажения на серве
   input3="rotten_flesh"
   input4="blaze_powder"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -160,7 +160,7 @@ description: "Некромантия Бога Искажения на серве
   input3="bone"
   input4="ghast_tear"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 ---
@@ -174,7 +174,7 @@ description: "Некромантия Бога Искажения на серве
   input4="iron_ingot"
   input5="iron_ingot"
   output="nether_brick"
-  shapeless="true"
+  shapeless
 />
 
 
