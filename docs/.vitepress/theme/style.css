@@ -236,7 +236,7 @@
   mask: var(--sidebar-nav-icon-image) center / contain no-repeat;
 }
 
-.VPSidebarItem .item > .link:has(.sidebar-nav-icon),
+.VPSidebarItem .item > .link > .text:has(.sidebar-nav-icon),
 .VPSidebarItem .item > .text:has(.sidebar-nav-icon) {
   display: inline-flex;
   align-items: center;
