@@ -10,6 +10,17 @@ interface SidebarOptions {
   catalog?: 'general' | 'mobs';
 }
 
+type SidebarIcon =
+  | 'compass' | 'temple' | 'drop' | 'arch' | 'cube' | 'wrench' | 'sparkles' | 'map' | 'question'
+  | 'Atheism' | 'Bellum' | 'Cosm' | 'Distorta' | 'Finis' | 'Fungus' | 'Ignos' | 'Infinitum' | 'Mater'
+
+function sidebarLabel(text: string, icon: SidebarIcon) {
+  const safeText = text.replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]!)
+  return `<span class="sidebar-nav-icon" aria-hidden="true" style="--sidebar-nav-icon-image: url('/assets/sidebar-icons/${icon}.svg')"></span>${safeText}`
+}
+
 function getFolderSidebar(folder: string) {
   const dirPath = path.resolve(__dirname, '..' + folder);
   if (!fs.existsSync(dirPath)) return [];
@@ -34,22 +45,22 @@ function getWikiSidebar(options: SidebarOptions = {}) {
 
   return [
     {
-      text: 'Для новичков',
+      text: sidebarLabel('Для новичков', 'compass'),
       items: [
-        { text: 'Быстрый старт', link: '/guide/start' },
-        { text: 'Часто задаваемые вопросы', link: '/guide/faq/' },
-        { text: 'Кастомные крафты', link: '/guide/faq/custom_crafts' },
-        { text: 'Локации и Мир', link: '/guide/places/' }
+        { text: sidebarLabel('Быстрый старт', 'compass'), link: '/guide/start' },
+        { text: sidebarLabel('Часто задаваемые вопросы', 'question'), link: '/guide/faq/' },
+        { text: sidebarLabel('Кастомные крафты', 'wrench'), link: '/guide/faq/custom_crafts' },
+        { text: sidebarLabel('Локации и Мир', 'map'), link: '/guide/places/' }
       ]
     },
     {
-      text: 'Кастомный контент (Боги & Измерения)',
+      text: sidebarLabel('Кастомный контент (Боги & Измерения)', 'temple'),
       items: [
-        { text: 'Обзор Богов', link: '/gods/' },
-        { text: 'Система Праны', link: '/gods/prana' },
-        { text: 'Измерение Чистилище', link: '/gods/purgatory' },
+        { text: sidebarLabel('Обзор Богов', 'temple'), link: '/gods/' },
+        { text: sidebarLabel('Система Праны', 'drop'), link: '/gods/prana' },
+        { text: sidebarLabel('Измерение Чистилище', 'arch'), link: '/gods/purgatory' },
         {
-          text: '1. Постижение (Infinitum)',
+          text: sidebarLabel('Постижение', 'Infinitum'),
           link: '/gods/1_infinitum',
           collapsed: god !== '1_infinitum',
           items: [
@@ -67,7 +78,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '2. Естество (Mater)',
+          text: sidebarLabel('Естество', 'Mater'),
           link: '/gods/2_mater',
           collapsed: god !== '2_mater',
           items: [
@@ -83,7 +94,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '3. Расширение (Fungus)',
+          text: sidebarLabel('Расширение', 'Fungus'),
           link: '/gods/3_fungus',
           collapsed: god !== '3_fungus',
           items: [
@@ -99,7 +110,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '4. Окончание (Finis)',
+          text: sidebarLabel('Окончание', 'Finis'),
           link: '/gods/4_finis',
           collapsed: god !== '4_finis',
           items: [
@@ -115,7 +126,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '5. Война (Bellum)',
+          text: sidebarLabel('Война', 'Bellum'),
           link: '/gods/5_bellum',
           collapsed: god !== '5_bellum',
           items: [
@@ -130,7 +141,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '6. Космос (Cosm)',
+          text: sidebarLabel('Космос', 'Cosm'),
           link: '/gods/6_cosm',
           collapsed: god !== '6_cosm',
           items: [
@@ -148,7 +159,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '7. Искажение (Distorta)',
+          text: sidebarLabel('Искажение', 'Distorta'),
           link: '/gods/7_distorta',
           collapsed: god !== '7_distorta',
           items: [
@@ -168,7 +179,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: '8. Хаос (Ignos)',
+          text: sidebarLabel('Хаос', 'Ignos'),
           link: '/gods/8_ignos',
           collapsed: god !== '8_ignos',
           items: [
@@ -182,16 +193,16 @@ function getWikiSidebar(options: SidebarOptions = {}) {
             }
           ]
         },
-        { text: 'Блокираторы Богов (Атеизм)', link: '/gods/atheism' },
-        { text: 'Обзор кастомных предметов', link: '/gods/items/' },
+        { text: sidebarLabel('Блокираторы Богов (Атеизм)', 'Atheism'), link: '/gods/atheism' },
+        { text: sidebarLabel('Обзор кастомных предметов', 'cube'), link: '/gods/items/' },
         {
-          text: 'Общие предметы',
+          text: sidebarLabel('Общие предметы', 'cube'),
           link: '/gods/items/general/',
           collapsed: catalog !== 'general',
           items: getFolderSidebar('/gods/items/general')
         },
         {
-          text: 'Мобы',
+          text: sidebarLabel('Мобы', 'sparkles'),
           link: '/gods/mobs/',
           collapsed: catalog !== 'mobs',
           items: getFolderSidebar('/gods/mobs')
@@ -199,10 +210,10 @@ function getWikiSidebar(options: SidebarOptions = {}) {
       ]
     },
     {
-      text: 'Улучшения игры (Механики)',
+      text: sidebarLabel('Улучшения игры (Механики)', 'wrench'),
       items: [
         {
-          text: 'Обзор всех механик',
+          text: sidebarLabel('Обзор всех механик', 'wrench'),
           link: '/guide/mechanics/',
           items: [
             {

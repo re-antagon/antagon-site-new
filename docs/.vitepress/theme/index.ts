@@ -98,7 +98,6 @@ function initMineTip() {
   })
 }
 
-
 function applySelectionColorsStyle() {
   const selection = window.getSelection()
   if (!selection || selection.toString().trim() === '') {
