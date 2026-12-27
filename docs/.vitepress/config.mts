@@ -45,7 +45,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
 
   return [
     {
-      text: sidebarLabel('Для новичков', 'compass'),
+      text: 'Для новичков',
       items: [
         { text: sidebarLabel('Быстрый старт', 'compass'), link: '/guide/start' },
         { text: sidebarLabel('Часто задаваемые вопросы', 'question'), link: '/guide/faq/' },
@@ -54,11 +54,11 @@ function getWikiSidebar(options: SidebarOptions = {}) {
       ]
     },
     {
-      text: sidebarLabel('Кастомный контент (Боги & Измерения)', 'temple'),
+      text: 'Боги',
       items: [
-        { text: sidebarLabel('Обзор Богов', 'temple'), link: '/gods/' },
+        { text: sidebarLabel('Обзор богов', 'temple'), link: '/gods/' },
         { text: sidebarLabel('Система Праны', 'drop'), link: '/gods/prana' },
-        { text: sidebarLabel('Измерение Чистилище', 'arch'), link: '/gods/purgatory' },
+        { text: sidebarLabel('Чистилище', 'arch'), link: '/gods/purgatory' },
         {
           text: sidebarLabel('Постижение', 'Infinitum'),
           link: '/gods/1_infinitum',
@@ -194,7 +194,11 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         { text: sidebarLabel('Блокираторы Богов (Атеизм)', 'Atheism'), link: '/gods/atheism' },
-        { text: sidebarLabel('Обзор кастомных предметов', 'cube'), link: '/gods/items/' },
+      ]
+    },
+    {
+      text: 'Дополнительный контент',
+      items: [
         {
           text: sidebarLabel('Общие предметы', 'cube'),
           link: '/gods/items/general/',
@@ -206,14 +210,9 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           link: '/gods/mobs/',
           collapsed: catalog !== 'mobs',
           items: getFolderSidebar('/gods/mobs')
-        }
-      ]
-    },
-    {
-      text: sidebarLabel('Улучшения игры (Механики)', 'wrench'),
-      items: [
+        },
         {
-          text: sidebarLabel('Обзор всех механик', 'wrench'),
+          text: sidebarLabel('Механики', 'wrench'),
           link: '/guide/mechanics/',
           items: [
             {
@@ -492,7 +491,6 @@ export default defineConfig({
       '/gods/atheism': getWikiSidebar({ mechanicsSection: 'gods' }),
       '/gods/items/general/': getWikiSidebar({ catalog: 'general' }),
       '/gods/mobs/': getWikiSidebar({ catalog: 'mobs' }),
-      '/gods/items/': getWikiSidebar(),
       '/gods/': getWikiSidebar({ mechanicsSection: 'gods' }),
       '/promo/': [
         {
