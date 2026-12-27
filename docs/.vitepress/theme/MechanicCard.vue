@@ -8,6 +8,9 @@
           class="mechanic-card-image"
           :class="{ 'is-fallback': isFallback }"
           loading="lazy"
+          draggable="false"
+          @dragstart.prevent
+          @contextmenu.prevent
           @error="onImgError"
         />
       </div>
@@ -113,6 +116,8 @@ const parsedDescription = computed(() => {
   max-height: none !important;
   object-fit: cover !important;
   display: block !important;
+  user-select: none !important;
+  -webkit-user-drag: none !important;
   margin: 0 !important;
   padding: 0 !important;
   border: none !important;
