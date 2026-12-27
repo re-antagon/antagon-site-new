@@ -60,7 +60,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
         { text: sidebarLabel('Система Праны', 'drop'), link: '/gods/prana' },
         { text: sidebarLabel('Измерение Чистилище', 'arch'), link: '/gods/purgatory' },
         {
-          text: sidebarLabel('1. Постижение (Infinitum)', 'Infinitum'),
+          text: sidebarLabel('Постижение', 'Infinitum'),
           link: '/gods/1_infinitum',
           collapsed: god !== '1_infinitum',
           items: [
@@ -78,7 +78,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('2. Естество (Mater)', 'Mater'),
+          text: sidebarLabel('Естество', 'Mater'),
           link: '/gods/2_mater',
           collapsed: god !== '2_mater',
           items: [
@@ -94,7 +94,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('3. Расширение (Fungus)', 'Fungus'),
+          text: sidebarLabel('Расширение', 'Fungus'),
           link: '/gods/3_fungus',
           collapsed: god !== '3_fungus',
           items: [
@@ -110,7 +110,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('4. Окончание (Finis)', 'Finis'),
+          text: sidebarLabel('Окончание', 'Finis'),
           link: '/gods/4_finis',
           collapsed: god !== '4_finis',
           items: [
@@ -126,7 +126,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('5. Война (Bellum)', 'Bellum'),
+          text: sidebarLabel('Война', 'Bellum'),
           link: '/gods/5_bellum',
           collapsed: god !== '5_bellum',
           items: [
@@ -141,7 +141,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('6. Космос (Cosm)', 'Cosm'),
+          text: sidebarLabel('Космос', 'Cosm'),
           link: '/gods/6_cosm',
           collapsed: god !== '6_cosm',
           items: [
@@ -159,7 +159,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('7. Искажение (Distorta)', 'Distorta'),
+          text: sidebarLabel('Искажение', 'Distorta'),
           link: '/gods/7_distorta',
           collapsed: god !== '7_distorta',
           items: [
@@ -179,7 +179,7 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           ]
         },
         {
-          text: sidebarLabel('8. Хаос (Ignos)', 'Ignos'),
+          text: sidebarLabel('Хаос', 'Ignos'),
           link: '/gods/8_ignos',
           collapsed: god !== '8_ignos',
           items: [
