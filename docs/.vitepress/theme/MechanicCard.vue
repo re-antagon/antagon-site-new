@@ -1,5 +1,6 @@
 <template>
-  <div class="mechanic-card" @click="handleCardClick">
+  <div class="mechanic-card">
+    <a :href="resolvedHref" class="mechanic-card-overlay" :aria-label="resolvedTitle" @click.stop="handleTitleClick"></a>
     <a :href="resolvedHref" class="mechanic-card-media" :aria-label="resolvedTitle" @click.stop>
       <div class="mechanic-card-image-box" :class="{ 'is-fallback': isFallback }">
         <img
@@ -10,7 +11,6 @@
           loading="lazy"
           draggable="false"
           @dragstart.prevent
-          @contextmenu.prevent
           @error="onImgError"
         />
       </div>
@@ -86,17 +86,6 @@ function navigateToHref(e?: MouseEvent) {
 function handleTitleClick(e: MouseEvent) {
   if (e.ctrlKey || e.metaKey || e.button === 1) return
   e.preventDefault()
-  navigateToHref(e)
-}
-
-function handleCardClick(e: MouseEvent) {
-  const target = e.target as HTMLElement | null
-  const link = target?.closest('a')
-  // If the user clicked on a specific link inside description, let that link work normally
-  if (link && !link.classList.contains('mechanic-card-media') && !link.classList.contains('mechanic-card-title')) {
-    return
-  }
-  // Otherwise navigate to the card's target
   navigateToHref(e)
 }
 

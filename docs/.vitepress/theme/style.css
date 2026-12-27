@@ -352,6 +352,7 @@
 }
 
 .mechanic-card {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -373,7 +374,16 @@
   transform: translateY(-2px);
 }
 
+.mechanic-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
 .mechanic-card-media {
+  position: relative;
+  z-index: 2;
   display: block;
   flex-shrink: 0;
   text-decoration: none !important;
@@ -436,6 +446,8 @@
 }
 
 .mechanic-card-title {
+  position: relative;
+  z-index: 2;
   font-weight: 700;
   font-size: 1.05rem;
   color: var(--vp-c-text-1) !important;
@@ -466,6 +478,8 @@
 }
 
 .mechanic-card-desc a {
+  position: relative;
+  z-index: 3;
   color: var(--vp-c-brand-1);
   text-decoration: underline;
   text-underline-offset: 2px;
