@@ -216,25 +216,6 @@ function getWikiSidebar(options: SidebarOptions = {}) {
           link: '/guide/mechanics/',
           items: [
             {
-              text: 'Механики Богов и Пантеона',
-              link: '/guide/mechanics/#механики-богов-и-пантеона',
-              collapsed: mechanicsSection !== 'gods',
-              items: [
-                { text: 'Обзор Богов', link: '/gods/' },
-                { text: 'Система Праны', link: '/gods/prana' },
-                { text: 'Блокираторы Богов (Атеизм)', link: '/gods/atheism' },
-                { text: 'Заклинания Постижения', link: '/guide/mechanics/infinitum-spells' },
-                { text: 'Автоматоны Постижения', link: '/guide/mechanics/automatons' },
-                { text: 'Второй желудок (Fungus)', link: '/guide/mechanics/second_stomach' },
-                { text: 'Звёздная броня (Cosm)', link: '/guide/mechanics/star_armor' },
-                { text: 'Звёздный дракон (Cosm)', link: '/guide/mechanics/star_dragon'},
-                { text: 'Заклинания Искажения', link: '/guide/mechanics/distortion-spells' },
-                { text: 'Некромантия (Distorta)', link: '/guide/mechanics/necromancy' },
-                { text: 'Изгнание нежити (Distorta)', link: '/guide/mechanics/turn_undead' },
-                { text: 'Проклятые мечи (Distorta)', link: '/guide/mechanics/cursed_golden_swords' }
-              ]
-            },
-            {
               text: 'Физика и окружающий мир',
               link: '/guide/mechanics/#физика-и-окружающии-мир',
               collapsed: mechanicsSection !== 'physics',
@@ -252,8 +233,6 @@ function getWikiSidebar(options: SidebarOptions = {}) {
               collapsed: mechanicsSection !== 'transport',
               items: [
                 { text: 'Скоростные вагонетки', link: '/guide/mechanics/minecarts_acceleration' },
-                { text: 'Измерение Чистилище', link: '/gods/purgatory' },
-                { text: 'Локации и Мир', link: '/guide/places/' }
               ]
             },
             {
