@@ -7,8 +7,10 @@ const files = fs.readdirSync(itemsDir).filter(f => f.endsWith('.png')).map(f => 
 const dict = {
   // Common blocks & items
   air: 'Воздух',
+  amethyst_cluster: 'Аметистовый кластер',
   amethyst_shard: 'Осколок аметиста',
   apple: 'Яблоко',
+  armor_stand: 'Стойка для брони',
   arrow: 'Стрела',
   baked_potato: 'Печёный картофель',
   bamboo: 'Бамбук',
@@ -205,7 +207,7 @@ const dict = {
   honey_bottle: 'Бутылочка мёда',
   honeycomb: 'Пчелиные соты',
   honeycomb_block: 'Блок пчелиных сот',
-  hopper: 'Воронка',
+  hopper: 'Загрузочная воронка',
   hopper_minecart: 'Вагонетка с воронкой',
   ice: 'Лёд',
   ink_sac: 'Чернильный мешок',
@@ -235,6 +237,7 @@ const dict = {
   lapis_block: 'Лазуритовый блок',
   lapis_lazuli: 'Лазурит',
   lapis_ore: 'Лазуритовая руда',
+  lava_bucket: 'Ведро лавы',
   lead: 'Повод',
   leather: 'Кожа',
   leather_boots: 'Кожаные ботинки',
@@ -578,9 +581,21 @@ files.forEach(id => {
 console.log('Total files mapped:', files.length, 'Total keys in dict:', Object.keys(dict).length);
 
 // --- SCAN CUSTOM GOD ITEMS ---
-const customItemAssets = {};
-const customRuItemNames = {};
-const localItemRoutes = {};
+const customItemAssets = {
+  automaton_blank: '/assets/items/nether_brick.png',
+  [dict.iron_pickaxe]: '/assets/items/iron_pickaxe.png'
+}
+const customRuItemNames = {
+  tool_box: 'Ящик инструментов',
+  automaton_blank: 'Заготовка автоматона',
+  energy_cell: 'Энергоячейка',
+  [dict.iron_pickaxe]: dict.iron_pickaxe
+}
+const localItemRoutes = {
+  tool_box: '/guide/mechanics/automatons#ящик-инструментов',
+  automaton_blank: '/guide/mechanics/automatons#заготовка-автоматона',
+  energy_cell: '/guide/mechanics/automatons#энергоячеика'
+}
 const customItemTypes = {};
 
 function scanCustomItems(dir) {

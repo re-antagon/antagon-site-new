@@ -4,7 +4,7 @@ description: "Автоматоны Бога Постижения на серве
 
 # Автоматоны Постижения
 
-Автоматоны - механические существа Бога Постижения, создаваемые из заготовок и управляемые через **Ящик инструментов**. Абсолютно все механизмы собираются по единой схеме: сначала создается пустая заготовка, затем в нее вкладывается функционал нужного автоматона.
+Автоматоны — механические существа Бога Постижения. Для сборки любого автоматона нужны [![Ящик инструментов](/assets/items/custom/models_preview/tool_box_gui.png) ящик инструментов](#ящик-инструментов), [![Заготовка автоматона](/assets/items/nether_brick.png) заготовка](#заготовка-автоматона) и материалы для выбранного чертежа.
 
 
 ## Базовые компоненты
@@ -13,10 +13,11 @@ description: "Автоматоны Бога Постижения на серве
 
 Основной инструмент для работы с автоматонами. Используется для выбора чертежа, сборки, выключения, починки и диагностики механизмов.
 
-**Крафт:** стоя на поршне, на верстаке:
-- Верхний ряд: ![Железный слиток](/assets/items/iron_ingot.png) железный слиток, ![Редстоун](/assets/items/redstone.png) редстоун, ![Золотой слиток](/assets/items/gold_ingot.png) золотой слиток
-- Центр: ![Алмаз](/assets/items/diamond.png) алмаз
-- Оставшиеся 5 слотов: ![Медный слиток](/assets/items/copper_ingot.png) медные слитки
+Встаньте на <InventorySlot item="piston" class="invslot-plain" /> поршень и откройте <InventorySlot item="crafting_table" class="invslot-plain" /> верстак.
+
+- В верхний ряд слева направо положите <InventorySlot item="iron_ingot" class="invslot-plain" /> железный слиток, <InventorySlot item="redstone" class="invslot-plain" /> редстоуновую пыль и <InventorySlot item="gold_ingot" class="invslot-plain" /> золотой слиток.
+- В центр положите <InventorySlot item="diamond" class="invslot-plain" /> алмаз.
+- В остальные 5 ячеек положите по одному <InventorySlot item="copper_ingot" class="invslot-plain" /> медному слитку.
 
 <CraftingRecipe
   input1="iron_ingot"
@@ -28,56 +29,56 @@ description: "Автоматоны Бога Постижения на серве
   input7="copper_ingot"
   input8="copper_ingot"
   input9="copper_ingot"
-  output="brick"
+  output="tool_box"
 />
 
 ### Шестерня
 
-Базовая деталь для сборки автоматонов.
+[![Медная шестерня](/assets/items/custom/small/copper_cog.png) Медная шестерня](/gods/items/1_infinitum/Медная%20шестерня) нужна для сборки и починки автоматонов.
 
-**Крафт:** 4 ![Медный слиток](/assets/items/copper_ingot.png) медных слитка на верстаке (центральные поля с краев верстака).
+Для одной шестерни разложите 4 <InventorySlot item="copper_ingot" class="invslot-plain" /> медных слитка вокруг пустой центральной ячейки верстака. Углы оставьте пустыми.
 
 <CraftingRecipe
   input2="copper_ingot"
   input4="copper_ingot"
   input6="copper_ingot"
   input8="copper_ingot"
-  output="nether_brick"
+  output="copper_cog"
 />
 
 ### Заготовка автоматона
 
-Пустой моб-автоматон, не имеющий собственного функционала. Создается из 4 ![Шестерня](/assets/items/copper_ingot.png) шестерней на верстаке (квадратом, в углах).
+Для заготовки разложите 4 [![Медная шестерня](/assets/items/custom/small/copper_cog.png) медные шестерни](/gods/items/1_infinitum/Медная%20шестерня) по углам верстака. Получится пустой автоматон без собственных функций.
 
 <CraftingRecipe
-  input1="copper_ingot"
-  input3="copper_ingot"
-  input7="copper_ingot"
-  input9="copper_ingot"
-  output="nether_brick"
+  input1="copper_cog"
+  input3="copper_cog"
+  input7="copper_cog"
+  input9="copper_cog"
+  output="automaton_blank"
 />
 
 ### Энергоячейка
 
 Стандартизированный источник заряда. Вмещает **3600 единиц заряда (ЕЗ)**.
 
-**Крафт пустой ячейки:** 2 ![Медный слиток](/assets/items/copper_ingot.png) медных слитка (сверху и снизу) и ![Стекло](/assets/items/glass.png) стекло в между ними.
+Для пустой энергоячейки положите в один столбец верстака 2 <InventorySlot item="copper_ingot" class="invslot-plain" /> медных слитка, а между ними — <InventorySlot item="glass" class="invslot-plain" /> стекло.
 
 <CraftingRecipe
   input1="copper_ingot"
   input4="glass"
   input7="copper_ingot"
-  output="amethyst_shard"
+  output="energy_cell"
 />
 
-**Заполнение:** производится заклинанием **Аккумуляция** (см. Заклинания Постижения).
+Зарядите ячейку заклинанием [«Аккумуляция»](/guide/mechanics/infinitum-spells#_3-аккумуляция).
 
 
 ## Создание автоматона
 
-1. Возьмите в руки **Ящик инструментов**
+1. Возьмите в руки [![Ящик инструментов](/assets/items/custom/models_preview/tool_box_gui.png) ящик инструментов](#ящик-инструментов)
 2. Через ПКМ откройте меню и выберите нужный чертеж
-3. При наличии необходимых материалов в инвентаре **ударьте ящиком по заготовке**
+3. Соберите нужные материалы в инвентаре и ударьте ящиком по [![Заготовка автоматона](/assets/items/nether_brick.png) заготовке](#заготовка-автоматона)
 4. Заготовка превращается в выбранный автоматон
 
 ::: info Важно
@@ -132,8 +133,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 1 энергоячейка, 5 шестерней, 5 костей |
-| **Энерговместимость** | 3600 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 1 энергоячейка](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 5 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="bone" class="invslot-plain" /> 5 костей |
+| **Ёмкость** | 3600 ЕЗ |
 
 **Описание:**
 Конструкт похож на обычную собаку, действует как прирученная собака, но имеет **40 HP**. При атаке моб наносит урон **2 раза за удар**, урон каждой атаки равен **4** (каждый укус тратит **5 энергии**).
@@ -144,8 +145,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 4 энергоячейки, 10 шестерней, 1 ведро лавы, 1 железный блок |
-| **Энерговместимость** | 14400 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 4 энергоячейки](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 10 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="lava_bucket" class="invslot-plain" /> 1 ведро лавы<br><InventorySlot item="iron_block" class="invslot-plain" /> 1 железный блок |
+| **Ёмкость** | 14400 ЕЗ |
 
 **Описание:**
 Статичный механизм, имеет **100 HP**. Отслеживает всех автоматонов (кроме других зарядных станций) в радиусе **60 блоков** от себя и пополняет их заряд из своего запаса.
@@ -164,8 +165,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 2 энергоячейки, 20 шестерней, 6 громоотводов, 2 железных двери |
-| **Энерговместимость** | 7200 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 2 энергоячейки](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 20 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="lightning_rod" class="invslot-plain" /> 6 громоотводов<br><InventorySlot item="iron_door" class="invslot-plain" /> 2 железные двери |
+| **Ёмкость** | 7200 ЕЗ |
 
 **Описание:**
 При создании появляется **основная катушка**. Статичный механизм, имеет **85 HP**.
@@ -188,8 +189,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 1 энергоячейка, 15 шестерней, 1 алмаз, 1 железная кирка |
-| **Энерговместимость** | 3600 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 1 энергоячейка](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 15 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="diamond" class="invslot-plain" /> 1 алмаз<br><InventorySlot item="Железная кирка" class="invslot-plain" /> 1 железная кирка |
+| **Ёмкость** | 3600 ЕЗ |
 
 **Описание:**
 Раз в **7.5 секунд** ищет вокруг себя блок камня/руды и вскапывает его, роняя скопанное на землю (вскопанный блок тратит **5 ЕЗ**). Копаемый блок отмечается маской мишени.
@@ -205,8 +206,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 1 энергоячейка, 10 шестерни, 2 аметистовых кластеров (максимально выросших), 8 лазурита |
-| **Энерговместимость** | 3600 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 1 энергоячейка](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 10 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="amethyst_cluster" class="invslot-plain" /> 2 полностью выросших аметистовых кластера<br><InventorySlot item="lapis_lazuli" class="invslot-plain" /> 8 лазурита |
+| **Ёмкость** | 3600 ЕЗ |
 
 **Описание:**
 Статичный механизм, имеет **120 HP**. В пределах **30 блоков** от себя выбирает цели и выстреливает в них лучом.
@@ -228,8 +229,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 1 энергоячейка, 30 шестерней, 2 воронки, 1 раздатчик |
-| **Энерговместимость** | 3600 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 1 энергоячейка](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 30 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="hopper" class="invslot-plain" /> 2 загрузочные воронки<br><InventorySlot item="dispenser" class="invslot-plain" /> 1 раздатчик |
+| **Ёмкость** | 3600 ЕЗ |
 
 **Описание:**
 Статичный механизм, имеет **100 HP**. Каждые **15 секунд** телепортирует себе под ноги все предметы, лежащие на земле в радиусе **75 блоков** от себя. Каждый телепортированный предмет (независимо от размера стака - 1 или 64) тратит **5 ЕЗ**.
@@ -246,8 +247,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 1 энергоячейка, 48 шестерней, 1 осколок эха, 3 ока эндера, 9 обсидиана |
-| **Энерговместимость** | 3600 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 1 энергоячейка](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 48 медных шестерён](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="echo_shard" class="invslot-plain" /> 1 осколок эха<br><InventorySlot item="ender_eye" class="invslot-plain" /> 3 ока Края<br><InventorySlot item="obsidian" class="invslot-plain" /> 9 блоков обсидиана |
+| **Ёмкость** | 3600 ЕЗ |
 
 **Описание:**
 Статичный механизм, имеет **160 HP**, при создании находится в нерабочем состоянии.
@@ -269,8 +270,8 @@ description: "Автоматоны Бога Постижения на серве
 
 | Параметр | Значение |
 |:---------|:---------|
-| **Материалы** | 2 энергоячейки, 64 шестерни, 16 алмазов, 1 раздатчик, 8 огненных зарядов, 1 стойка для брони |
-| **Энерговместимость** | 7200 ЕЗ |
+| **Материалы** | [![Энергоячейка](/assets/items/custom/models_preview/energy_cell_gui.png) 2 энергоячейки](#энергоячеика)<br>[![Медная шестерня](/assets/items/custom/small/copper_cog.png) 64 медные шестерни](/gods/items/1_infinitum/Медная%20шестерня)<br><InventorySlot item="diamond" class="invslot-plain" /> 16 алмазов<br><InventorySlot item="dispenser" class="invslot-plain" /> 1 раздатчик<br><InventorySlot item="fire_charge" class="invslot-plain" /> 8 огненных зарядов<br><InventorySlot item="armor_stand" class="invslot-plain" /> 1 стойка для брони |
+| **Ёмкость** | 7200 ЕЗ |
 
 **Описание:**
 Статичный механизм, имеет **100 HP**. Игрок, ударив по нему рукой, может одеть костюм на себя (одевается помимо брони, как дополнительный элемент).
@@ -307,16 +308,16 @@ description: "Автоматоны Бога Постижения на серве
 
 ## Сравнительная таблица автоматонов
 
-| Автоматон | Материалы | Энерговместимость | HP |
+| Автоматон | Материалы | Ёмкость | HP |
 |:----------|:----------|:------------------|:---|
-| Медная гончая | 1 энергоячейка, 5 шестерней, 5 костей | 3600 ЕЗ | 40 |
-| Зарядная станция | 4 энергоячейки, 10 шестерней, 1 ведро лавы, 1 железный блок | 14400 ЕЗ | 100 |
-| Силовое поле | 2 энергоячейки, 20 шестерней, 6 громоотводов, 2 железных двери | 7200 ЕЗ | 85 (катушка) |
-| Копатель | 1 энергоячейка, 15 шестерней, 1 алмаз, 1 железная кирка | 3600 ЕЗ | - |
-| Турель | 1 энергоячейка, 4 шестерни, 6 аметистовых друз, 8 лазурита, 16 пузырьков опыта | 3600 ЕЗ | 120 |
-| Притягиватель | 1 энергоячейка, 30 шестерней, 2 воронки, 1 раздатчик | 3600 ЕЗ | 100 |
-| Телепорт | 1 энергоячейка, 48 шестерней, 1 осколок эха, 3 ока эндера, 9 обсидиана | 3600 ЕЗ | 160 |
-| Боевой Костюм | 2 энергоячейки, 64 шестерни, 16 алмазов, 1 раздатчик, 8 огненных зарядов, 1 стойка для брони | 7200 ЕЗ | 100 |
+| [Медная гончая](#_1-медная-гончая) | <InventorySlot item="energy_cell" /><InventorySlot item="copper_cog" :count="5" /><InventorySlot item="bone" :count="5" /> | 3600 ЕЗ | 40 |
+| [Зарядная станция](#_2-зарядная-станция) | <InventorySlot item="energy_cell" :count="4" /><InventorySlot item="copper_cog" :count="10" /><InventorySlot item="lava_bucket" /><InventorySlot item="iron_block" /> | 14400 ЕЗ | 100 |
+| [Силовое поле](#_3-силовое-поле) | <InventorySlot item="energy_cell" :count="2" /><InventorySlot item="copper_cog" :count="20" /><InventorySlot item="lightning_rod" :count="6" /><InventorySlot item="iron_door" :count="2" /> | 7200 ЕЗ | 85 (катушка) |
+| [Копатель](#_4-копатель) | <InventorySlot item="energy_cell" /><InventorySlot item="copper_cog" :count="15" /><InventorySlot item="diamond" /><InventorySlot item="Железная кирка" /> | 3600 ЕЗ | - |
+| [Турель](#_5-турель) | <InventorySlot item="energy_cell" /><InventorySlot item="copper_cog" :count="10" /><InventorySlot item="amethyst_cluster" :count="2" /><InventorySlot item="lapis_lazuli" :count="8" /> | 3600 ЕЗ | 120 |
+| [Притягиватель](#_6-притягиватель) | <InventorySlot item="energy_cell" /><InventorySlot item="copper_cog" :count="30" /><InventorySlot item="hopper" :count="2" /><InventorySlot item="dispenser" /> | 3600 ЕЗ | 100 |
+| [Телепорт](#_7-телепорт) | <InventorySlot item="energy_cell" /><InventorySlot item="copper_cog" :count="48" /><InventorySlot item="echo_shard" /><InventorySlot item="ender_eye" :count="3" /><InventorySlot item="obsidian" :count="9" /> | 3600 ЕЗ | 160 |
+| [Боевой Костюм](#_8-боевои-костюм) | <InventorySlot item="energy_cell" :count="2" /><InventorySlot item="copper_cog" :count="64" /><InventorySlot item="diamond" :count="16" /><InventorySlot item="dispenser" /><InventorySlot item="fire_charge" :count="8" /><InventorySlot item="armor_stand" /> | 7200 ЕЗ | 100 |
 
 
 ## Связанные страницы

@@ -198,7 +198,7 @@ export const ruItemNames: Record<string, string> = {
   "honey_bottle": "Бутылочка мёда",
   "honeycomb": "Пчелиные соты",
   "honeycomb_block": "Блок пчелиных сот",
-  "hopper": "Воронка",
+  "hopper": "Загрузочная воронка",
   "hopper_minecart": "Вагонетка с воронкой",
   "ice": "Лёд",
   "ink_sac": "Чернильный мешок",
@@ -495,7 +495,7 @@ export const ruItemNames: Record<string, string> = {
   "allay_spawn_egg": "Яйцо призыва (allay)",
   "allium": "Allium",
   "amethyst_block": "Amethyst block",
-  "amethyst_cluster": "Amethyst cluster",
+  "amethyst_cluster": "Аметистовый кластер",
   "amethyst_shard": "Осколок аметиста",
   "ancient_debris": "Ancient debris",
   "andesite": "Andesite",
@@ -917,7 +917,7 @@ export const ruItemNames: Record<string, string> = {
   "knowledge_book": "Knowledge book",
   "large_amethyst_bud": "Large amethyst bud",
   "large_fern": "Large fern",
-  "lava_bucket": "Lava bucket",
+  "lava_bucket": "Ведро лавы",
   "levitation": "Levitation",
   "light_blue_banner": "Голубой флаг",
   "light_blue_bed": "Голубая кровать",
@@ -1450,6 +1450,7 @@ export const ruItemNames: Record<string, string> = {
   "zombified_piglin_spawn_egg": "Яйцо призыва (zombified piglin)"
 };
 export const customItemAssets: Record<string, string> = {
+  "automaton_blank": "/assets/items/nether_brick.png",
   "archon_helmet_firstperson_lefthand": "/assets/items/custom/models_preview/archon_helmet_firstperson_lefthand.png",
   "archon helmet firstperson lefthand": "/assets/items/custom/models_preview/archon_helmet_firstperson_lefthand.png",
   "archon_helmet_firstperson_righthand": "/assets/items/custom/models_preview/archon_helmet_firstperson_righthand.png",
@@ -1486,6 +1487,10 @@ export const customItemAssets: Record<string, string> = {
   "besplotniy mech thirdperson lefthand": "/assets/items/custom/models_preview/besplotniy_mech_thirdperson_lefthand.png",
   "besplotniy_mech_thirdperson_righthand": "/assets/items/custom/models_preview/besplotniy_mech_thirdperson_righthand.png",
   "besplotniy mech thirdperson righthand": "/assets/items/custom/models_preview/besplotniy_mech_thirdperson_righthand.png",
+  "energy_cell_gui": "/assets/items/custom/models_preview/energy_cell_gui.png",
+  "energy cell gui": "/assets/items/custom/models_preview/energy_cell_gui.png",
+  "energy_cell": "/assets/items/custom/models_preview/energy_cell_gui.png",
+  "energy cell": "/assets/items/custom/models_preview/energy_cell_gui.png",
   "hishnik_firstperson_lefthand": "/assets/items/custom/models_preview/hishnik_firstperson_lefthand.png",
   "hishnik firstperson lefthand": "/assets/items/custom/models_preview/hishnik_firstperson_lefthand.png",
   "hishnik_firstperson_righthand": "/assets/items/custom/models_preview/hishnik_firstperson_righthand.png",
@@ -1968,6 +1973,10 @@ export const customItemAssets: Record<string, string> = {
   "silva shield thirdperson lefthand": "/assets/items/custom/models_preview/silva_shield_thirdperson_lefthand.png",
   "silva_shield_thirdperson_righthand": "/assets/items/custom/models_preview/silva_shield_thirdperson_righthand.png",
   "silva shield thirdperson righthand": "/assets/items/custom/models_preview/silva_shield_thirdperson_righthand.png",
+  "tool_box_gui": "/assets/items/custom/models_preview/tool_box_gui.png",
+  "tool box gui": "/assets/items/custom/models_preview/tool_box_gui.png",
+  "tool_box": "/assets/items/custom/models_preview/tool_box_gui.png",
+  "tool box": "/assets/items/custom/models_preview/tool_box_gui.png",
   "udochka_obrechennih_dush_firstperson_lefthand": "/assets/items/custom/models_preview/udochka_obrechennih_dush_firstperson_lefthand.png",
   "udochka obrechennih dush firstperson lefthand": "/assets/items/custom/models_preview/udochka_obrechennih_dush_firstperson_lefthand.png",
   "udochka_obrechennih_dush_firstperson_righthand": "/assets/items/custom/models_preview/udochka_obrechennih_dush_firstperson_righthand.png",
@@ -3460,6 +3469,10 @@ export const customItemAssets: Record<string, string> = {
   "nebula essence": "/assets/items/custom/models_preview/nebula_essence.gif"
 };
 export const customRuItemNames: Record<string, string> = {
+  "tool_box": "Ящик инструментов",
+  "automaton_blank": "Заготовка автоматона",
+  "energy_cell": "Энергоячейка",
+  "Железная кирка": "Железная кирка",
   "shade_helmet": "Броня отвода глаз",
   "shade helmet": "Броня отвода глаз",
   "shade_chestplate": "Нагрудник отвода глаз",
@@ -4751,6 +4764,9 @@ export const customRuItemNames: Record<string, string> = {
   "nebula essence": "Фиолетовая эссенция"
 };
 export const localItemRoutes: Record<string, string> = {
+  "tool_box": "/guide/mechanics/automatons#ящик-инструментов",
+  "automaton_blank": "/guide/mechanics/automatons#заготовка-автоматона",
+  "energy_cell": "/guide/mechanics/automatons#энергоячеика",
   "MiH": "/gods/items/1_infinitum/MiH",
   "mih": "/gods/items/1_infinitum/MiH",
   "Гаечный ключ": "/gods/items/1_infinitum/Гаечный ключ",
