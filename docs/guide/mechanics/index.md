@@ -6,52 +6,7 @@ description: "Обзор механик и фишек сервера Re:Antagon.
 
 Раздел **Механики** содержит описание изменившихся или уникальных механик сервера Re:Antagon, обогащающих ванильное выживание.
 
-::: tip Подсказка
-Механики, заклинания и реликвии, принадлежащие конкретным Богам, вынесены в соответствующие **[Хабы Богов](/gods/)**.
-:::
 
-
-## Механики Богов и Пантеона
-
-Все божественные механики привязаны к соответствующим страницам-хабам:
-
-<div class="mechanic-list">
-  <MechanicCard
-    title="Обзор Пантеона Богов"
-    href="/gods/"
-    description="8 Богов, их покровительство, благословения и мутации"
-  />
-  <MechanicCard
-    title="Система Праны"
-    href="/gods/prana"
-    description="Ключевой ресурс энергетики и выживания"
-  />
-  <MechanicCard
-    title="Блокираторы Богов (Атеизм)"
-    href="/gods/atheism"
-    description="Устройства и блокираторы, ослабляющие влияние Богов вокруг"
-  />
-  <MechanicCard
-    title="Постижение (Infinitum)"
-    href="/gods/1_infinitum"
-    description="[Заклинания Постижения](/guide/mechanics/infinitum-spells) и [Автоматоны](/guide/mechanics/automatons)"
-  />
-  <MechanicCard
-    title="Расширение (Fungus)"
-    href="/gods/3_fungus"
-    description="Механика [Второй желудок](/guide/mechanics/second_stomach)"
-  />
-  <MechanicCard
-    title="Космос (Cosm)"
-    href="/gods/6_cosm"
-    description="[Звездный дракон](/guide/mechanics/star_dragon) и [Звездная броня](/guide/mechanics/star_armor)"
-  />
-  <MechanicCard
-    title="Искажение (Distorta)"
-    href="/gods/7_distorta"
-    description="[Заклинания](/guide/mechanics/distortion-spells), [Некромантия](/guide/mechanics/necromancy), [Нежить](/guide/mechanics/turn_undead), [Проклятые мечи](/guide/mechanics/cursed_golden_swords) и [Паутина](/guide/mechanics/web)"
-  />
-</div>
 
 
 ## Физика и Окружающий мир
@@ -92,11 +47,6 @@ description: "Обзор механик и фишек сервера Re:Antagon.
     href="/guide/mechanics/minecarts_acceleration"
     description="Формула ускорения вагонеток от специальных блоков под рельсами"
     img="/assets/mechanics/minecart_speed.jpg"
-  />
-  <MechanicCard
-    title="Измерение Чистилище"
-    href="/gods/purgatory"
-    description="Четвертое измерение, Буря Праха, укрытия и босс Око Шторма"
   />
 </div>
 
@@ -161,9 +111,3 @@ description: "Обзор механик и фишек сервера Re:Antagon.
     description="Справочник особых бафов и дебафов"
   />
 </div>
-
-
-## Связанные разделы
-
-- [Для новичков (Быстрый старт)](/guide/start) — базовые гайды по началу игры
-- [Обзор кастомных предметов](/gods/items/) — реликвии и снаряжение

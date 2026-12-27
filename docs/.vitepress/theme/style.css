@@ -220,6 +220,28 @@
   gap: 4px;
 }
 
+/* Small monochrome icons keep the sidebar labels aligned with the supplied god marks. */
+.VPSidebarItem .sidebar-nav-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  color: currentColor;
+  vertical-align: -4px;
+  background-color: currentColor;
+  -webkit-mask: var(--sidebar-nav-icon-image) center / contain no-repeat;
+  mask: var(--sidebar-nav-icon-image) center / contain no-repeat;
+}
+
+.VPSidebarItem .item > .link > .text:has(.sidebar-nav-icon),
+.VPSidebarItem .item > .text:has(.sidebar-nav-icon) {
+  display: inline-flex;
+  align-items: center;
+}
+
 /**
  * Component: Item Cards Grid
  * -------------------------------------------------------------------------- */
@@ -330,6 +352,7 @@
 }
 
 .mechanic-card {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -351,7 +374,16 @@
   transform: translateY(-2px);
 }
 
+.mechanic-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
 .mechanic-card-media {
+  position: relative;
+  z-index: 2;
   display: block;
   flex-shrink: 0;
   text-decoration: none !important;
@@ -414,6 +446,8 @@
 }
 
 .mechanic-card-title {
+  position: relative;
+  z-index: 2;
   font-weight: 700;
   font-size: 1.05rem;
   color: var(--vp-c-text-1) !important;
@@ -444,6 +478,8 @@
 }
 
 .mechanic-card-desc a {
+  position: relative;
+  z-index: 3;
   color: var(--vp-c-brand-1);
   text-decoration: underline;
   text-underline-offset: 2px;

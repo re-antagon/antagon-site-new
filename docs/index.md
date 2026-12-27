@@ -27,7 +27,7 @@ features:
   - icon: 🎒
     title: Кастомные предметы
     details: Уникальные инструменты, оружие и снаряжение. Открывай новые механики и улучшай свой арсенал.
-    link: /gods/items/
+    link: /gods/items/general/
     linkText: Подробнее о предметах
   - icon: 👾
     title: Особые мобы
